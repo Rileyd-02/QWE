@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To the prettiest girl in the world ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+:root {
+    --sunset-1:#FFF5E1;
+    --sunset-4:#FFB882;
+    --sunset-6:#FF7F50;
+    --sunset-8:#C44569;
+    --warm-shadow:rgba(255,127,80,0.15);
+    --text-primary:#5D4037;
+    --text-secondary:#8D6E63;
+}
+
+body {
+    font-family:'Crimson Text', serif;
+    background:linear-gradient(135deg, var(--sunset-1), var(--sunset-4));
+    color:var(--text-primary);
+}
+
+
+.hero {
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-title {
+    font-family:'Playfair Display';
+    font-size:4rem;
+    color:var(--sunset-8);
+}
+
+.hero-subtitle {
+    font-size:1.5rem;
+    color:var(--text-secondary);
+}
+
+.container {
+    max-width:800px;
+    margin:auto;
+    padding:3rem 1.5rem;
+}
+
+
+.letter-section {
+    margin-top:5rem;
+    padding:2.5rem;
+    background:rgba(255,255,255,0.7);
+    border-radius:20px;
+    backdrop-filter:blur(10px);
+}
+
+.letter-title {
+    font-family:'Playfair Display';
+    font-size:2rem;
+    text-align:center;
+    margin-bottom:2rem;
+    color:var(--sunset-8);
+}
+
+.letter-text {
+    font-size:1.2rem;
+    line-height:2;
+    white-space:pre-line;
+}
+
+/* CURSOR */
+.cursor {
+    animation:blink 1s infinite;
+    font-weight:bold;
+    color:var(--sunset-8);
+}
+
+@keyframes blink {
+    0%,100% {opacity:1;}
+    50% {opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <h1 class="hero-title">To the prettiest girl in the world </h1>
+    <p class="hero-subtitle">Thinking of you</p>
+</section>
+
+<div class="container">
+
+    
+    <div class="letter-section">
+        <h2 class="letter-title">Dear Kaylin</h2>
+        <p class="letter-text">
+            <span id="typedText"></span><span class="cursor">|</span>
+        </p>
+    </div>
+
+</div>
+
+<script>
+const letter = `Hi Pineapple, its been almost a year and a half since we started dating and I cannot be more grateful to have you in my life. You are such a wonderful person and I feel so lucky to call you mine.
+1 Corinthians 13:7 – Love bears all things, believes all things, hopes all things, endures all things.
+I came across this verse, and it immediately made me think of you and it made me realize how much I love you in a way I can’t even fully describe.
+I miss you in ways I don’t always know how to explain… in the quiet moments, in the small things, in the way my day feels incomplete without you in it. Sometimes it hits me all at once that you’re not here, and it hurts more than I let on.
+But even in that, I wouldn’t trade what we have for anything.
+Because what we have is something a lot of people aren’t lucky enough to find, even in the same city (like our friend) and here we are, loving each other despite the distance. It’s hard… but that’s how I know it’s real, and I promise you it will all be worth it.
+I’m putting my ego aside like you said I don’t want to play any games. You’re my priority. Even if it’s just staying silent on the phone, watching videos together, or even falling asleep on the phone… I love doing life with you.
+I have never misssed someone so deeply who I haven't actually lost...There are moments where I just wish I could hold you, even for a second just to remind myself you’re real and not just someone I miss this much and see through a screen. It drives me crazy not being able to be there with you but it will be worse to not have you in my life at all, So I will wait as long as it takes, i will fight as hard as i can and I will love you much as i can to finally be together (sooooooon we wont even feel the time go by)
+I can’t wait to see you again very soon. I love you
+And I would choose you every time, in every distance and in every lifetime
+
+නාඳුනනා සුභ හීනේ සුව මැව්ව සුරඟන නුඹදෝ
+හාද වෙලා මල් වාරේ වස්සාන උණුහුම මගෙදෝ
+මගේ වාගේ දැනුණා නෙතු වින්ද මොහොතේ හා
+භව ගාණක් රැඳුනා එක හීනයක මා
+පුදුමයි අද ළඳුනේ නුඹ මාගේ වෙලා
+සතුටින් ඇස් තෙමුණා දුටුවාදෝ මන්දා
+ළඟ රැඳෙමි මා දිවි තුරා මම රකිනවා පණ සදා
+
+Your Pineapple
+`;
+
+
+let i = 0;
+function typeWriter() {
+    if (i < letter.length) {
+        document.getElementById("typedText").textContent += letter.charAt(i);
+        i++;
+
+        let speed = Math.random() * 40 + 20;
+
+        if (letter.charAt(i-1).match(/[.,\n]/)) {
+            speed += 120;
+        }
+
+        setTimeout(typeWriter, speed);
+    }
+}
+
+
+window.onload = typeWriter;
+</script>
+
+</body>
+</html>
